@@ -1,0 +1,24 @@
+
+# VA Portfolio — Ready-to-Upload Package
+
+This package contains a single-page portfolio website with realistic mock screenshots and placeholders for your contact details.
+You can upload these files to GitHub and deploy with Vercel (free).
+
+## What's included
+- `index.html` — the single-page website (placeholders used for name/email)
+- `styles.css` — styling (corporate blue/gray)
+- `images/` — realistic mock images (email inbox, calendar, itinerary, scheduling)
+- `upload-guide/` — step-by-step guide images and instructions
+- `README.md` — this file
+
+## Quick steps to publish
+1. Create a GitHub repository (name it `va-portfolio`)
+2. On your repo page on GitHub, click **Add file → Upload files**, then drag & drop the files from this ZIP root.
+3. Commit changes.
+4. Go to https://vercel.com, sign up with GitHub, and **Import Project** → choose your `va-portfolio` repo → Deploy.
+5. Share your new link!
+
+## How to update your name/email later
+1. Open `index.html` in a text editor (Notepad, TextEdit, or VS Code).
+2. Replace `YOUR NAME HERE` and `youremail@example.com` with your real details.
+3. Save and upload the changed file to GitHub (upload will prompt commit) — Vercel will auto-deploy the change.
